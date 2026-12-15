@@ -8,8 +8,6 @@ follows the target while cancelling the drone's own motion, and writes an annota
  
 <img width="1366" height="639" alt="image" src="https://github.com/user-attachments/assets/5c2d5023-7652-4581-87dd-f1e4138daff7" />
 
-<img src="download.mp4" width="80%" alt="Uygulama Önizlemesi">
-
 ## What it does
  
 - **Automatic target finding.** Target = red box. Every other detected vehicle = green box.
