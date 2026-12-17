@@ -152,3 +152,7 @@ Useful ones: `overlay_min_conf` / `overlay_min_conf_large` (green-box sensitivit
 | `CSRT tracker not available` | see "OpenCV note" |
 | PyTorch fails to install | use Python 3.12 (`py -3.12 -m venv .venv`) |
 | activation blocked in PowerShell | `Set-ExecutionPolicy -Scope Process Bypass` |
+
+## Author
+
+Created by [oguzhan_00](https://github.com/oguzhan-00).
