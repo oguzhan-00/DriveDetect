@@ -7,6 +7,8 @@ in the video, outlines it in **red**, outlines every other vehicle in **green**,
 follows the target while cancelling the drone's own motion, and writes an annotated video plus speed and heatmap plots.
  
 <img width="1366" height="639" alt="image" src="https://github.com/user-attachments/assets/5c2d5023-7652-4581-87dd-f1e4138daff7" />
+<img width="802" height="430" alt="speed" src="https://github.com/user-attachments/assets/00b18963-8f36-436c-86be-259548b168f6" />
+<img width="787" height="537" alt="heatmap" src="https://github.com/user-attachments/assets/8352f5e4-0217-4753-a158-d93f032224d5" />
 
 ## What it does
  
