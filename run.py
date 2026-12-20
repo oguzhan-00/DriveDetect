@@ -6,7 +6,7 @@ SRC_DIR = ROOT_DIR / "src"
 
 sys.path.insert(0, str(SRC_DIR))
 
-from visiontrack.cli import main
+from drivedetect.cli import main
 
 if __name__ == "__main__":
     raise SystemExit(main())
