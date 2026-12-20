@@ -3,7 +3,8 @@
 Automatic target tracking and motion analytics for UAV video.
 
 DriveDetect watches a drone video and automatically finds the car you are looking for, using a few photos of it as a reference. It then follows that car through the video, marks every other vehicle, and shows you where the car went and how fast it was moving.
-  
+
+<img width="384" height="216" alt="result" src="https://github.com/user-attachments/assets/4413bfca-ee6e-418a-9cec-4f4b26b06d14" />
 <img width="1366" height="639" alt="image" src="https://github.com/user-attachments/assets/5c2d5023-7652-4581-87dd-f1e4138daff7" />
 <img width="802" height="430" alt="speed" src="https://github.com/user-attachments/assets/00b18963-8f36-436c-86be-259548b168f6" />
 <img width="787" height="537" alt="heatmap" src="https://github.com/user-attachments/assets/8352f5e4-0217-4753-a158-d93f032224d5" />
